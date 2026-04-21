@@ -1,0 +1,81 @@
+
+        body {
+            width: 80%;
+            margin: 0 auto;
+            background-color: rgb(178, 227, 240);
+            padding: 20px;
+        }
+        
+.inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-size: x-large;
+}
+        .pinkcat{
+            font-size: 50px;
+            text-decoration: underline;
+            color: rgb(33, 13, 121);
+            background-color: rgb(127, 151, 219);
+        }
+        ul{
+            background-color: rgb(23, 76, 146);
+            color: rgb(0, 0, 0);
+            padding: 10px;
+        }
+        p{
+            color: darkblue;
+        }
+        .white{
+            color: rgb(102, 192, 219);
+        }
+        .main-content{
+            width:70%;
+            float: left;
+            padding: 10p;
+        }
+    .relativeDiy{
+        position:absolute;
+        top: 50px;
+        left: 100px;
+    }
+    .fixedDiy{
+        position: fixed;
+        top: 180px;
+        left: 100px;
+    }
+    .button{
+      padding: 20px;
+      margin: 180px; 
+      border: 5px; color: rgb(149, 207, 230);
+    }
+    .flex-container{
+        display: flex;
+        flex-direction: column;
+        justify-content:center;
+        gap: 3px;
+        height: 300px;
+        color: blue;
+        background-color: cornflowerblue;
+        align-items: flex-end;
+    }
+    .menu-container{
+        color: dimgrey;
+        background-color: darkseagreen;
+        padding: 20px 0;
+    }
+    .menu{
+        border: 1px solid grey;
+        width: 900px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .links{
+        width: 300px;
+        display: flex;
+    }
+    .photo-grid{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
